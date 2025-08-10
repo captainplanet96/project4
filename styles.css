@@ -1,0 +1,64 @@
+body {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: black;
+    background-color: burlywood;
+    max-width: 50em;
+    margin: auto;
+    line-height: 1.4;
+    padding: 1em;
+    text-align: left;
+}
+.top-nav, .bottom-nav {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    margin: 1em 0;
+    background-color:#ad926e;
+    padding: 0.5em;
+    border-radius: 5px;
+}
+nav a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-right: 2px solid #000;
+}
+nav a:last-child {
+    border-right: none;
+}
+nav a:hover {
+    color: #ffea76;
+    text-decoration: underline;
+}
+.float-image {
+    float: right;
+    margin: 0 0 1em 1em;
+    max-width: 40%;
+    height: auto;
+    border: 1px solid #000;
+}
+footer {
+    font-size: 0.8em;
+    text-align: center;
+    margin-top: 3em;
+    border-top: 1px solid #000;
+    padding-top: 1em;
+    color: #000;
+}
+header {
+    margin-bottom: 2em;
+}
+main article section p {
+    margin-bottom: 1em;
+}
+@media (max-width: 600px){
+    .float-image {
+        float: none;
+        display: block;
+        margin: 0 auto 1em;
+        max-width: 100%;
+    }
+}
